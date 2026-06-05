@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Ragul C, CSE student and full-stack developer behind Scholarship Guidance Platform." />
+  <title>Ragul C | Full-Stack Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- PHOTO LIGHTBOX -->
+  <div class="lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Full photo of Ragul C">
+    <button class="lightbox-close" aria-label="Close photo">&times;</button>
+    <img src="assets/ragul-full.jpg" alt="Ragul C full photo" />
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#main" aria-label="Ragul C home">
+        <span class="brand-mark">RC</span>
+        <span>Ragul C</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav class="nav-links" id="mobileMenu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#project">Project</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero section-shell">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">CSE Student at KIOT, Salem</p>
+          <h1>Full-stack developer building useful software for real student problems.</h1>
+          <p class="lead">
+            I am Ragul C, a 3rd year Computer Science student focused on React, Node.js,
+            databases, and practical product thinking. My recent work is a Scholarship
+            Guidance Platform that helps students prepare before applying on NSP or state portals.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#project">View Project</a>
+            <a class="btn secondary" href="https://github.com/ragulchandran2007-star/Basic-Fundamentals-of-C-Programming-training" target="_blank" rel="noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              GitHub
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Quick highlights">
+            <button class="stat-btn" data-target="frontend-detail">
+              <strong>Front-End</strong>
+              <span>React, HTML, CSS &amp; more</span>
+            </button>
+            <button class="stat-btn" data-target="backend-detail">
+              <strong>Back-End</strong>
+              <span>Node, Express &amp; APIs</span>
+            </button>
+            <button class="stat-btn" data-target="database-detail">
+              <strong>Database</strong>
+              <span>SQL, MongoDB &amp; more</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="profile-panel" data-reveal aria-label="Profile summary">
+          <div class="profile-top">
+            <button class="profile-photo-btn" id="openPhoto" aria-label="View full photo of Ragul C">
+              <img src="assets/ragul-photo.png" alt="Ragul C profile photo" />
+              <span class="photo-hint">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                View
+              </span>
+            </button>
+            <div>
+              <p class="profile-name">Ragul C</p>
+              <p class="profile-role">Frontend &amp; Backend Developer</p>
+            </div>
+          </div>
+
+          <div class="focus-list">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MongoDB</span>
+            <span>SQL</span>
+            <span>JavaScript</span>
+          </div>
+
+          <p class="profile-note">
+            I like projects where design, logic, and data all meet in one place.
+            SGP is exactly that kind of build: practical, student-focused, and technically layered.
+          </p>
+        </aside>
+      </div>
+
+      <!-- SKILL DETAIL PANELS -->
+      <div class="container">
+        <div class="skill-detail-panel" id="frontend-detail" role="region" aria-label="Frontend skills detail">
+          <button class="panel-close" aria-label="Close panel">✕</button>
+          <div class="panel-inner">
+            <div class="panel-header">
+              <span class="panel-icon">🎨</span>
+              <div>
+                <h3>Front-End Development</h3>
+                <p>Building responsive, interactive, and accessible interfaces</p>
+              </div>
+            </div>
+            <div class="panel-cols">
+              <div class="panel-col">
+                <h4>Concepts I Know</h4>
+                <ul>
+                  <li>Semantic HTML5 &amp; Accessibility (ARIA)</li>
+                  <li>Responsive &amp; Mobile-First CSS</li>
+                  <li>Flexbox &amp; CSS Grid Layouts</li>
+                  <li>CSS Variables &amp; Animations</li>
+                  <li>Component-Based Architecture</li>
+                  <li>React Hooks (useState, useEffect, useRef)</li>
+                  <li>Client-Side Routing</li>
+                  <li>Form Handling &amp; Validation</li>
+                  <li>API Integration with Axios / Fetch</li>
+                  <li>Intersection Observer &amp; Scroll Effects</li>
+                </ul>
+              </div>
+              <div class="panel-col">
+                <h4>Tools &amp; Technologies</h4>
+                <div class="tool-tags">
+                  <span>React 19</span>
+                  <span>React Router</span>
+                  <span>JavaScript (ES6+)</span>
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>Axios</span>
+                  <span>Tesseract.js</span>
+                  <span>PDF.js</span>
+                  <span>Google Fonts</span>
+                  <span>VS Code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-detail-panel" id="backend-detail" role="region" aria-label="Backend skills detail">
+          <button class="panel-close" aria-label="Close panel">✕</button>
+          <div class="panel-inner">
+            <div class="panel-header">
+              <span class="panel-icon">⚙️</span>
+              <div>
+                <h3>Back-End Development</h3>
+                <p>Building secure, efficient server-side systems and APIs</p>
+              </div>
+            </div>
+            <div class="panel-cols">
+              <div class="panel-col">
+                <h4>Concepts I Know</h4>
+                <ul>
+                  <li>RESTful API Design</li>
+                  <li>Middleware &amp; Request Pipelines</li>
+                  <li>Authentication &amp; Session Management</li>
+                  <li>Rate Limiting &amp; CAPTCHA Integration</li>
+                  <li>File Uploads &amp; Multer</li>
+                  <li>Sensitive Data Masking</li>
+                  <li>Input Validation &amp; Sanitization</li>
+                  <li>Route Structuring &amp; MVC Pattern</li>
+                  <li>Error Handling &amp; Logging</li>
+                  <li>Environment Variables &amp; Secrets (.env)</li>
+                </ul>
+              </div>
+              <div class="panel-col">
+                <h4>Tools &amp; Technologies</h4>
+                <div class="tool-tags">
+                  <span>Node.js</span>
+                  <span>Express.js</span>
+                  <span>Groq API</span>
+                  <span>Anthropic API</span>
+                  <span>Multer</span>
+                  <span>dotenv</span>
+                  <span>Postman</span>
+                  <span>REST APIs</span>
+                  <span>CORS</span>
+                  <span>npm</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-detail-panel" id="database-detail" role="region" aria-label="Database skills detail">
+          <button class="panel-close" aria-label="Close panel">✕</button>
+          <div class="panel-inner">
+            <div class="panel-header">
+              <span class="panel-icon">🗄️</span>
+              <div>
+                <h3>Database &amp; Data</h3>
+                <p>Structuring, querying, and managing data effectively</p>
+              </div>
+            </div>
+            <div class="panel-cols">
+              <div class="panel-col">
+                <h4>Concepts I Know</h4>
+                <ul>
+                  <li>Relational Database Design (ERD, Normalization)</li>
+                  <li>SQL Queries — SELECT, JOIN, GROUP BY, Subqueries</li>
+                  <li>NoSQL Document Schema Design</li>
+                  <li>CRUD Operations</li>
+                  <li>Indexing &amp; Query Optimization</li>
+                  <li>Mongoose ODM for MongoDB</li>
+                  <li>Data Validation at Schema Level</li>
+                  <li>Eligibility Rule Logic &amp; Reporting</li>
+                  <li>Aggregation Pipelines</li>
+                  <li>Backup &amp; Data Safety Concepts</li>
+                </ul>
+              </div>
+              <div class="panel-col">
+                <h4>Tools &amp; Technologies</h4>
+                <div class="tool-tags">
+                  <span>MongoDB</span>
+                  <span>MySQL</span>
+                  <span>SQL</span>
+                  <span>Mongoose</span>
+                  <span>MongoDB Compass</span>
+                  <span>MySQL Workbench</span>
+                  <span>JSON</span>
+                  <span>Schema Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-shell">
+      <div class="container two-col">
+        <div class="section-heading" data-reveal>
+          <span class="section-kicker">About me</span>
+          <h2>I build with clear structure, steady iteration, and a bias for useful features.</h2>
+        </div>
+        <div class="about-text" data-reveal>
+          <p>
+            My foundation is in C, C++, Java, JavaScript, SQL, and MongoDB. On the web side,
+            I work with semantic HTML, responsive CSS, React components, API integration,
+            backend routes, and data validation.
+          </p>
+          <p>
+            I care about making software that is easy for people to understand and safe enough
+            to trust, especially when it handles documents, student information, or eligibility data.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project" class="project-section">
+      <div class="container">
+        <div class="project-hero" data-reveal>
+          <div>
+            <span class="section-kicker">Featured project</span>
+            <h2>Scholarship Guidance Platform</h2>
+            <p>
+              A React and Express based pre-submission assistant for students applying to
+              scholarships. It helps users understand DBT readiness, check eligibility,
+              upload documents, review issues, and prepare before official submission.
+            </p>
+          </div>
+          <img src="assets/sgp-robot.png" alt="Scholarship Guidance Platform assistant visual" />
+        </div>
+
+        <div class="feature-grid" data-reveal>
+          <article class="feature-card">
+            <span>01</span>
+            <h3>Eligibility Engine</h3>
+            <p>Matches community, income, course, and year details against major NSP and Tamil Nadu scholarship schemes.</p>
+          </article>
+          <article class="feature-card">
+            <span>02</span>
+            <h3>Document Upload Flow</h3>
+            <p>Supports document extraction with OCR and AI-assisted checks for marksheets, income, and community certificates.</p>
+          </article>
+          <article class="feature-card">
+            <span>03</span>
+            <h3>Readiness Dashboard</h3>
+            <p>Tracks scholarship preparation status so students can catch missing details before application time.</p>
+          </article>
+          <article class="feature-card">
+            <span>04</span>
+            <h3>Privacy-Aware Backend</h3>
+            <p>Express backend with rate limiting, session tokens, CAPTCHA support, sensitive data masking, and validation.</p>
+          </article>
+          <article class="feature-card">
+            <span>05</span>
+            <h3>Reports and Feedback</h3>
+            <p>Includes review/report routes and saved comparison reports to help users understand application issues.</p>
+          </article>
+          <article class="feature-card">
+            <span>06</span>
+            <h3>Renewal Reminders</h3>
+            <p>Built-in renewal alert flow for multi-year scholarship planning and continued student support.</p>
+          </article>
+        </div>
+
+        <div class="stack-strip" data-reveal>
+          <span>React 19</span>
+          <span>React Router</span>
+          <span>Express</span>
+          <span>Axios</span>
+          <span>Tesseract.js</span>
+          <span>PDF.js</span>
+          <span>Groq API</span>
+          <span>Anthropic API</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-shell">
+      <div class="container">
+        <div class="section-heading compact" data-reveal>
+          <span class="section-kicker">Skills</span>
+          <h2>Tools I use to turn ideas into working screens and systems.</h2>
+        </div>
+
+        <div class="skills-grid" data-reveal>
+          <div class="skill-block">
+            <h3>Programming</h3>
+            <p>C, C++, Java, JavaScript, problem solving, OOP fundamentals.</p>
+          </div>
+          <div class="skill-block">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, responsive layouts, React.js, components, routing, UI polish.</p>
+          </div>
+          <div class="skill-block">
+            <h3>Backend</h3>
+            <p>Node.js, Express APIs, middleware, validation, rate limits, secure request handling.</p>
+          </div>
+          <div class="skill-block">
+            <h3>Data</h3>
+            <p>SQL queries, MongoDB documents, schema thinking, reports, eligibility rules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div data-reveal>
+          <span class="section-kicker">Contact</span>
+          <h2>Let us connect.</h2>
+          <p>
+            I am open to internships, project collaborations, and learning opportunities
+            where I can contribute to real software.
+          </p>
+        </div>
+        <div class="contact-card" data-reveal>
+          <div class="contact-links">
+            <a class="contact-link-btn linkedin" href="https://www.linkedin.com/in/ragul-c-245225339" target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a class="contact-link-btn github" href="https://github.com/ragulchandran2007-star/Basic-Fundamentals-of-C-Programming-training" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              GitHub
+            </a>
+          </div>
+          <span class="contact-meta">KIOT, Salem | 3rd Year CSE</span>
+          <span class="contact-meta">Focus: Java, C++, React, Node.js, APIs, Databases</span>
+          <span class="contact-meta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            9363132424
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Ragul C</span>
+      <span>© <span id="year"></span> All rights reserved</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

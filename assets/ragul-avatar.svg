@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Ragul C profile avatar</title>
+  <desc id="desc">Polished developer profile avatar with initials RC</desc>
+  <defs>
+    <linearGradient id="cardGradient" x1="28" y1="18" x2="210" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="68" y1="46" x2="184" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(184 42) rotate(133) scale(124 112)">
+      <stop offset="0" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#a7f3d0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#064e3b" flood-opacity=".18"/>
+    </filter>
+    <clipPath id="roundCard">
+      <rect x="14" y="14" width="212" height="212" rx="46"/>
+    </clipPath>
+  </defs>
+  <rect width="240" height="240" rx="50" fill="#ffffff"/>
+  <g clip-path="url(#roundCard)">
+    <rect x="14" y="14" width="212" height="212" fill="url(#cardGradient)"/>
+    <circle cx="188" cy="42" r="96" fill="url(#halo)"/>
+    <path d="M15 189c30-17 62-27 96-27 42 0 79 20 115 47v18H14v-38Z" fill="#d1fae5"/>
+    <g filter="url(#softShadow)">
+      <path d="M68 205c8-45 30-69 52-69s44 24 52 69H68Z" fill="url(#accent)"/>
+      <path d="M96 145h48l-10 23h-28l-10-23Z" fill="#f4c3a5"/>
+      <ellipse cx="120" cy="96" rx="36" ry="39" fill="#f5d1b7"/>
+      <path d="M80 91c2-31 24-49 52-46 21 2 35 17 38 45-21-12-60-12-90 1Z" fill="#052e27"/>
+      <path d="M83 89c8-15 24-25 47-24 19 1 32 10 39 25-22-9-54-10-86-1Z" fill="#047857" opacity=".82"/>
+      <path d="M98 167c10 9 35 9 46 0l9 38H89l9-38Z" fill="#047857" opacity=".35"/>
+      <path d="M105 151c9 9 21 9 30 0" fill="none" stroke="#85513f" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+      <circle cx="104" cy="98" r="3" fill="#052e27"/>
+      <circle cx="136" cy="98" r="3" fill="#052e27"/>
+    </g>
+    <circle cx="174" cy="178" r="32" fill="#ffffff" filter="url(#softShadow)"/>
+    <circle cx="174" cy="178" r="27" fill="url(#accent)"/>
+    <text x="174" y="188" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#ffffff">RC</text>
+  </g>
+  <rect x="14" y="14" width="212" height="212" rx="46" fill="none" stroke="#bbf7d0" stroke-width="2"/>
+</svg>
